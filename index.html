@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Convertisseur</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+<h1>Convertisseur</h1>
+
+<select id="type">
+    <option value="currency">Devise</option>
+    <option value="temperature">Température</option>
+    <option value="length">Longueur</option>
+</select>
+
+<input type="number" id="value" placeholder="Valeur à convertir">
+
+<select id="from"></select>
+<select id="to"></select>
+
+<button onclick="convert()">Convertir</button>
+
+<p id="result"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
